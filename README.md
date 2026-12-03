@@ -13,13 +13,9 @@ Unity / C#, Android target. Final-year project.
 ### NAENRA (ARENA.ENG) — multiplayer competitive typing / word game
 Three-month internship deliverable at Axon Active Vietnam (primary developer). Colyseus, Supabase, Render.
 - Core system: tiered power-ups, scoring formula, anti-cheat validation
-- Single active session per account via Supabase Realtime Broadcast
+- Competitive multiplayer typing / word game, ELO-ranked
+- Core selection: players pick tiered power-ups (TFT-style) within a 15-second countdown
 - Live: https://naenra.xyz
 
-## Product
-- NAENRA Core effect formulas spec
-- NAENRA audio design spec
-- Have Bean FYP report (EN/VI)
-
 ## Contact
-Email: giabao.0411.04@gmail.com · itch.io: homge231.itch.io/ · LinkedIn: linkedin.com/in/bao-nguyen-2514293b6/
+Email: giabao.0411.04@gmail.com  · LinkedIn: linkedin.com/in/bao-nguyen-2514293b6/
