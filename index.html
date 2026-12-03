@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bao — Game Developer Portfolio</title>
+<style>
+:root{--bg:#fbf7ef;--fg:#16120d;--mut:#5d554a;--card:#fff;--line:#16120d;--acc:#f26a2e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15110c;--fg:#f5efe3;--mut:#b5ab9b;--card:#201a13;--line:#f5efe3;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15110c;--fg:#f5efe3;--mut:#b5ab9b;--card:#201a13;--line:#f5efe3;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:2.4rem;line-height:1.15;margin:0 0 8px}
+h2{font-size:1.3rem;margin:44px 0 14px;display:flex;align-items:center;gap:10px}
+h2 span{background:var(--acc);color:#fff;border:2px solid var(--line);border-radius:6px;font-size:.8rem;padding:1px 8px}
+p{margin:0 0 12px}
+.mut{color:var(--mut)}
+.card{background:var(--card);border:2px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:16px}
+.card h3{margin:0 0 4px;font-size:1.1rem}
+.tag{display:inline-block;font-size:.75rem;border:1.5px solid var(--line);border-radius:999px;padding:0 9px;margin:2px 4px 2px 0}
+ul{margin:8px 0 0;padding-left:20px}
+li{margin-bottom:4px}
+a{color:var(--acc);font-weight:600}
+.todo{color:var(--mut);font-style:italic}
+</style>
+</head>
+<body>
+<main>
+<h1>Bao</h1>
+<p class="mut">Game developer · Unity / C# · Final-year Computer Science student, Greenwich University, Da Nang · Software Engineer intern, Axon Active Vietnam</p>
+<p>Focus: 2D top-down roguelite auto-shooters, mobile-performance architecture (Observer pattern, object pooling, entity management). Long-term direction: solo game development.</p>
+
+<h2><span>01</span> Builder</h2>
+
+<div class="card">
+<h3>Have Bean — 2D top-down roguelite auto-shooter</h3>
+<p class="mut">Final-year project · Unity / C# · Android target</p>
+<span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Android</span><span class="tag">Roguelite</span>
+<ul>
+<li>Dynamic stat calculator</li>
+<li>Observer pattern for decoupled events</li>
+<li>Object pooling, targeting 60 FPS on mid-range Android</li>
+<li>Shop mechanics, wave managers, dual-currency system</li>
+<li>Status: ~80% of technical functionality implemented</li>
+</ul>
+<p style="margin-top:10px"><span class="todo">Playable build / video link: [ADD itch.io / APK / YouTube URL]</span><br><span class="todo">Source: [ADD GitHub URL]</span></p>
+</div>
+
+<div class="card">
+<h3>NAENRA (ARENA.ENG) — multiplayer competitive typing / word game</h3>
+<p class="mut">Three-month internship deliverable at Axon Active Vietnam · primary developer</p>
+<span class="tag">Colyseus</span><span class="tag">Supabase</span><span class="tag">Render</span><span class="tag">Multiplayer</span>
+<ul>
+<li>Core system: tiered power-ups, scoring formula <code>((Base + ComboBonus) + flat_buff) * multiplier_buff</code>, anti-cheat validation</li>
+<li>Oracle Core with progressive hint reveal, capped at 60%</li>
+<li>Single active session per account via Supabase Realtime Broadcast</li>
+<li>Multiplayer infrastructure on Colyseus</li>
+<li>Auth: dual JWT + Supabase session, Google OAuth, email via Resend</li>
+<li>Deployed on Render with custom domains <a href="https://naenra.xyz">naenra.xyz</a> and api.naenra.xyz</li>
+<li>Sprint tracking in Jira (5 sprints)</li>
+</ul>
+</div>
+
+<h2><span>02</span> Product</h2>
+
+<div class="card">
+<h3>Design &amp; systems documentation</h3>
+<ul>
+<li>NAENRA Core effect formulas spec (scoring, tiers, upgrade chains)</li>
+<li>NAENRA audio design spec (BGM / SFX per branch)</li>
+<li>NAENRA data-integrity review of the <code>cores</code> table</li>
+<li>Have Bean: FYP report (requirements, architecture, implementation, testing) in English / Vietnamese</li>
+</ul>
+<p class="todo">Attach: [ADD links to GDD / spec PDFs / balance sheet]</p>
+</div>
+
+<div class="card">
+<h3>Teardown / analysis</h3>
+<p class="todo">[ADD one short teardown of a game's core loop or economy — e.g. Brotato — as a link or PDF]</p>
+</div>
+
+<h2><span>03</span> Skills</h2>
+<div class="card">
+<span class="tag">Unity</span><span class="tag">C#</span><span class="tag">Design patterns</span><span class="tag">Object pooling</span><span class="tag">Mobile optimization</span><span class="tag">Node.js multiplayer (Colyseus)</span><span class="tag">Supabase</span><span class="tag">Jira / Sprints</span>
+</div>
+
+<h2><span>04</span> Contact</h2>
+<div class="card">
+<p class="todo">Email: [ADD] · GitHub: [ADD] · itch.io: [ADD] · LinkedIn: [ADD]</p>
+</div>
+</main>
+</body>
+</html>
